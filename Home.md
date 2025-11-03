@@ -31,6 +31,6 @@ In the above schematic, one can see an MCP2515-based module. This is related to 
 
 ## Tests
 
-On the one hand, the Arduino was connected to a laptop via an USB wire. On the otherone hand, the HC-05 bluetooth module was pared with said laptop.
+On the one hand, the Arduino was connected to a laptop via an USB wire. On the otherone hand, the HC-05 bluetooth module was paired with said laptop.
 The blink example was uploaded successively via the two COM ports: the one over USB and the one over bluetooth.
 Both uploading worked well, without any interference betweens the RXs, TXs and RESETs circuitries.
